@@ -38,7 +38,7 @@ end
 -- Helper: convert blocks to rich html text
 local function blocks_to_html(blocks)
   local doc = pandoc.Pandoc(blocks)
-  return pandoc.write(doc, "html")
+  return pandoc.write(doc, "html", {html_math_method = "mathjax"})
 end
 
 local function open_dom_elements(element, kv)
