@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# moodlequiz
+# moodlequiz <a href="https://numbats.github.io/moodlequiz/"><img src="man/figures/logo.svg" align="right" height="139" alt="moodlequiz website" /></a>
 
 <!-- badges: start -->
 

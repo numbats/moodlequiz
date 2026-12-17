@@ -14,7 +14,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# moodlequiz
+# moodlequiz <a href="https://numbats.github.io/moodlequiz/"><img src="man/figures/logo.svg" align="right" height="139" alt="moodlequiz website" /></a>
 
 <!-- badges: start -->
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)

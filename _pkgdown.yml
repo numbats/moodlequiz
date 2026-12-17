@@ -1,4 +1,7 @@
 url: https://numbats.github.io/moodlequiz/
 template:
   bootstrap: 5
-
+  opengraph:
+    image:
+      src: social-card.png
+      alt: "The moodlequiz hex sticker"
