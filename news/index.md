@@ -4,6 +4,8 @@
 
 ## moodlequiz 0.2.1
 
+CRAN release: 2026-04-10
+
 Minor patch to fix the incorrect language in the DESCRIPTION.
 
 ## moodlequiz 0.2.0
